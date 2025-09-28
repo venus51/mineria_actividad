@@ -1,0 +1,501 @@
+Edad,Género,EstadoCivil,Promedio,CréditosAprobados,Asistencia(%),Estrato,IngresoFamiliar,Beca,Deserción
+22,Femenino,Soltero,3.52,48,48.0,5,2245127.0,No,No
+35,Masculino,Soltero,4.28,35,98.0,3,3473983.0,No,No
+30,Femenino,Soltero,3.05,125,99.0,1,133729.0,No,No
+26,Otro,Soltero,3.31,67,94.0,4,3079791.0,No,No
+23,Femenino,Casado,,77,96.0,3,1855391.0,No,Sí
+36,Masculino,Unión libre,3.99,104,99.0,3,,No,Sí
+22,Femenino,Casado,3.15,121,58.0,3,2336436.0,No,No
+34,Femenino,Soltero,,118,86.0,3,1757635.0,Sí,No
+38,Femenino,Casado,3.5,113,91.0,3,2464042.0,No,No
+26,Otro,Unión libre,3.29,9,53.0,3,2808861.0,No,Sí
+26,Masculino,Unión libre,2.98,148,95.0,4,808679.0,No,No
+39,Otro,Casado,,139,77.0,5,2811935.0,No,No
+36,Otro,Casado,3.74,90,92.0,3,2005183.0,No,Sí
+19,Masculino,Casado,2.69,1,75.0,4,3082272.0,No,No
+23,Masculino,Soltero,3.27,117,79.0,5,1835881.0,No,No
+39,Masculino,Casado,2.85,12,56.0,3,1623672.0,Sí,No
+18,Masculino,Casado,3.8,159,69.0,3,2021643.0,Sí,No
+37,Masculino,Casado,2.44,94,48.0,4,2081488.0,No,No
+36,Femenino,Unión libre,,143,72.0,3,1469772.0,No,No
+17,Masculino,Unión libre,3.39,31,95.0,5,1602956.0,No,Sí
+39,Masculino,Soltero,3.98,31,91.0,3,,No,No
+27,Femenino,Soltero,3.17,123,64.0,6,1652283.0,No,No
+21,Masculino,Unión libre,2.92,10,,1,2541048.0,No,No
+17,Femenino,Unión libre,4.14,9,50.0,1,1890116.0,Sí,Sí
+36,Masculino,Unión libre,2.48,14,92.0,4,2807252.0,No,No
+16,Masculino,Casado,2.1,16,74.0,2,1851656.0,Sí,Sí
+27,Femenino,Casado,3.42,145,80.0,2,854785.0,Sí,No
+37,Femenino,Unión libre,2.95,152,98.0,3,2477819.0,No,Sí
+27,Femenino,Casado,2.69,58,53.0,2,1461101.0,Sí,Sí
+32,Femenino,Casado,3.55,77,69.0,1,1813306.0,Sí,No
+25,Femenino,Soltero,3.32,123,80.0,6,2990057.0,Sí,Sí
+31,Masculino,Unión libre,2.92,113,,2,1071303.0,No,No
+30,Masculino,Unión libre,2.56,21,98.0,4,2131795.0,No,No
+30,Femenino,Casado,3.64,157,43.0,4,1967585.0,No,No
+34,Femenino,Unión libre,3.53,31,67.0,5,2560740.0,No,Sí
+27,Otro,Soltero,3.15,112,47.0,1,2684122.0,No,Sí
+38,Masculino,Soltero,4.12,119,41.0,5,,No,No
+35,Masculino,Soltero,2.66,148,80.0,3,1711700.0,Sí,No
+18,Femenino,Unión libre,,121,85.0,4,2378698.0,No,No
+20,Masculino,Unión libre,2.85,31,61.0,4,3068524.0,No,No
+34,Otro,Unión libre,3.18,118,80.0,5,1978168.0,No,Sí
+22,Femenino,Unión libre,3.32,38,95.0,3,1786195.0,No,No
+36,Masculino,Unión libre,3.08,11,94.0,4,2310536.0,No,No
+24,Femenino,Soltero,3.38,17,55.0,3,2030981.0,No,Sí
+22,Femenino,Casado,2.57,148,68.0,4,929832.0,No,Sí
+33,Masculino,Soltero,3.92,140,88.0,6,2191464.0,No,No
+19,Otro,Unión libre,3.16,148,87.0,2,922590.0,No,Sí
+29,Femenino,Soltero,3.76,125,69.0,6,2299584.0,No,Sí
+33,Femenino,Unión libre,3.37,135,51.0,1,1362285.0,No,No
+24,Masculino,Unión libre,3.43,45,,1,2029499.0,No,Sí
+36,Femenino,Soltero,3.48,103,50.0,1,2312475.0,Sí,Sí
+17,Masculino,Unión libre,3.42,134,85.0,3,3963122.0,No,No
+35,Masculino,Casado,,150,89.0,4,2594199.0,Sí,No
+30,Otro,Unión libre,3.86,85,60.0,1,3091839.0,No,No
+22,Masculino,Casado,3.3,149,60.0,1,3497398.0,No,No
+27,Masculino,Casado,3.55,88,44.0,5,2391404.0,No,No
+23,Otro,Unión libre,3.16,21,87.0,5,2228551.0,Sí,No
+30,Otro,Soltero,3.92,91,59.0,5,1146623.0,No,No
+18,Femenino,Casado,2.86,28,76.0,5,1906696.0,Sí,No
+29,Femenino,Soltero,4.1,12,,4,,No,No
+32,Masculino,Casado,3.18,1,83.0,2,1679152.0,No,Sí
+19,Masculino,Unión libre,2.48,28,72.0,3,3496530.0,No,No
+33,Masculino,Unión libre,3.26,26,92.0,4,2091697.0,No,No
+23,Femenino,Casado,0.5,49,48.0,2,1299280.0,No,Sí
+19,Femenino,Unión libre,3.62,94,48.0,4,3099626.0,Sí,Sí
+17,Femenino,Casado,,150,43.0,1,2764220.0,No,No
+21,Femenino,Unión libre,2.98,87,74.0,3,2806122.0,No,No
+37,Masculino,Soltero,2.26,43,56.0,3,395095.0,No,No
+25,Femenino,Unión libre,2.97,21,73.0,4,3558936.0,No,Sí
+19,Masculino,Soltero,1.99,96,63.0,3,1553188.0,Sí,Sí
+37,Femenino,Unión libre,2.41,2,71.0,4,2622363.0,No,No
+33,Masculino,Soltero,3.58,117,40.0,1,4019039.0,No,No
+27,Femenino,Unión libre,,18,47.0,2,3724266.0,No,Sí
+17,Masculino,Soltero,3.41,22,84.0,5,1217950.0,Sí,No
+25,Masculino,Casado,2.72,156,62.0,4,844386.0,Sí,Sí
+19,Masculino,Casado,3.18,29,86.0,2,3144277.0,No,No
+29,Femenino,Soltero,,38,79.0,5,2113644.0,No,No
+31,Femenino,Unión libre,2.62,107,51.0,2,1599294.0,Sí,No
+30,Masculino,Soltero,3.95,110,93.0,3,2496974.0,No,No
+23,Masculino,Unión libre,3.64,24,51.0,2,1869696.0,No,No
+29,Femenino,Casado,3.09,127,85.0,4,2561059.0,No,No
+38,Masculino,Unión libre,3.21,110,86.0,4,2053585.0,No,No
+23,Femenino,Casado,3.3,135,54.0,2,2577910.0,No,Sí
+36,Femenino,Unión libre,2.18,105,80.0,5,1284373.0,No,No
+31,Masculino,Unión libre,3.08,143,58.0,3,3139569.0,No,Sí
+28,Masculino,Unión libre,,71,65.0,2,2558098.0,No,No
+33,Otro,Soltero,2.7,128,91.0,2,2517037.0,Sí,No
+30,Masculino,Soltero,3.06,107,68.0,2,1105864.0,Sí,No
+36,Masculino,Casado,4.1,4,61.0,1,3359705.0,No,Sí
+39,Femenino,Casado,3.52,2,79.0,3,1989027.0,Sí,No
+28,Otro,Soltero,2.91,131,60.0,5,2582439.0,No,No
+24,Otro,Casado,3.49,103,90.0,3,1741740.0,Sí,No
+30,Femenino,Soltero,3.9,63,77.0,2,2208711.0,Sí,Sí
+28,Masculino,Unión libre,3.66,105,59.0,1,2237701.0,No,No
+16,Masculino,Casado,3.23,97,96.0,2,-255944.0,No,No
+22,Femenino,Casado,2.88,9,68.0,3,2465958.0,No,Sí
+24,Femenino,Soltero,3.55,148,90.0,4,3572273.0,Sí,Sí
+39,Masculino,Casado,3.4,127,43.0,2,2431824.0,Sí,No
+16,Otro,Casado,3.65,45,94.0,4,1233833.0,No,No
+27,Masculino,Unión libre,3.52,154,46.0,5,2519969.0,No,Sí
+23,Femenino,Casado,3.72,65,67.0,3,2847584.0,No,Sí
+39,Masculino,Unión libre,,111,67.0,5,2409973.0,No,Sí
+26,Femenino,Soltero,3.86,12,43.0,3,1940698.0,No,No
+34,Masculino,Casado,3.3,136,61.0,4,1806280.0,No,No
+32,Masculino,Unión libre,4.24,85,,3,1802952.0,No,No
+23,Masculino,Soltero,2.86,89,84.0,3,2558221.0,No,No
+18,Femenino,Casado,,57,42.0,2,874300.0,No,No
+18,Femenino,Soltero,3.3,53,61.0,3,1702501.0,No,Sí
+16,Femenino,Casado,2.87,11,83.0,2,3276487.0,No,Sí
+20,Otro,Soltero,2.96,13,41.0,3,3307356.0,No,Sí
+25,Masculino,Soltero,3.04,120,63.0,2,817482.0,Sí,No
+22,Masculino,Unión libre,3.41,120,73.0,5,1094869.0,Sí,No
+24,Femenino,Soltero,3.46,19,66.0,4,1783503.0,No,Sí
+22,Masculino,Casado,2.91,74,94.0,3,2714071.0,No,No
+24,Otro,Casado,3.19,143,80.0,2,538020.0,Sí,No
+23,Masculino,Unión libre,4.27,69,40.0,5,1956153.0,No,No
+27,Otro,Casado,,55,47.0,5,,No,Sí
+17,Masculino,Casado,3.42,100,62.0,4,3060771.0,No,No
+16,Femenino,Casado,3.22,131,77.0,2,658473.0,No,No
+31,Femenino,Soltero,3.26,110,45.0,3,2074032.0,No,Sí
+38,Otro,Soltero,3.51,124,61.0,2,1685112.0,Sí,No
+38,Masculino,Casado,2.69,131,64.0,2,3175839.0,Sí,Sí
+39,Femenino,Unión libre,3.07,19,57.0,4,2478122.0,Sí,No
+20,Otro,Soltero,2.37,137,56.0,4,1531347.0,No,No
+18,Femenino,Unión libre,3.4,23,51.0,3,2682709.0,Sí,No
+27,Femenino,Casado,3.52,153,45.0,5,1688936.0,No,No
+23,Femenino,Casado,,36,65.0,3,2799463.0,No,Sí
+37,Femenino,Soltero,3.99,53,66.0,3,1810338.0,No,No
+18,Femenino,Casado,2.59,102,47.0,3,2843733.0,Sí,No
+16,Femenino,Soltero,2.47,148,58.0,5,2348865.0,Sí,No
+18,Otro,Casado,3.31,37,99.0,1,4608392.0,Sí,No
+20,Masculino,Casado,3.72,3,81.0,5,1957683.0,No,No
+30,Masculino,Soltero,0.0,56,40.0,5,2306289.0,No,No
+29,Otro,Soltero,2.97,19,96.0,2,1616460.0,Sí,Sí
+18,Femenino,Soltero,3.74,16,68.0,3,2002148.0,Sí,No
+16,Femenino,Casado,3.18,118,84.0,5,-161468.0,Sí,No
+20,Femenino,Casado,3.11,70,88.0,3,2372467.0,Sí,No
+38,Masculino,Unión libre,3.64,3,74.0,5,3074299.0,No,No
+29,Masculino,Soltero,,13,79.0,5,2317304.0,No,Sí
+22,Femenino,Casado,2.41,2,53.0,3,948910.0,No,No
+24,Masculino,Casado,,79,74.0,3,1358570.0,No,No
+30,Femenino,Soltero,3.89,54,,5,55846.0,Sí,No
+30,Masculino,Unión libre,2.89,131,84.0,4,2783139.0,No,Sí
+25,Otro,Soltero,3.4,119,,2,1194789.0,No,No
+28,Otro,Unión libre,3.45,23,95.0,1,1977033.0,No,Sí
+34,Femenino,Casado,3.33,157,88.0,3,1877009.0,No,No
+22,Femenino,Unión libre,2.92,81,52.0,5,3190181.0,Sí,No
+32,Masculino,Casado,2.86,146,77.0,5,2068225.0,Sí,Sí
+35,Femenino,Soltero,3.19,158,88.0,4,2647114.0,Sí,Sí
+19,Femenino,Soltero,3.79,59,85.0,2,2437171.0,No,Sí
+20,Masculino,Soltero,3.47,146,88.0,2,3087529.0,No,No
+38,Otro,Unión libre,3.01,48,47.0,5,1808701.0,No,Sí
+22,Femenino,Casado,3.59,62,82.0,2,10000000.0,No,Sí
+28,Otro,Soltero,1.78,109,59.0,2,411470.0,No,No
+30,Femenino,Soltero,3.77,149,99.0,2,2685978.0,No,No
+26,Femenino,Casado,2.33,151,72.0,4,1306704.0,Sí,No
+19,Masculino,Soltero,3.02,108,65.0,5,1605800.0,No,No
+28,Otro,Casado,2.64,75,78.0,2,2455531.0,Sí,Sí
+22,Femenino,Casado,2.55,29,60.0,3,2449121.0,No,No
+34,Masculino,Casado,3.78,57,92.0,4,2485142.0,No,No
+37,Masculino,Casado,2.97,116,88.0,6,891073.0,Sí,No
+17,Masculino,Casado,3.37,158,81.0,2,3159224.0,No,No
+25,Femenino,Unión libre,3.18,99,82.0,3,1279482.0,No,No
+28,Otro,Soltero,3.44,18,93.0,3,1386170.0,No,No
+36,Masculino,Unión libre,3.24,93,80.0,5,2510317.0,No,No
+21,Femenino,Soltero,2.56,112,48.0,3,1770623.0,No,Sí
+27,Masculino,Unión libre,3.7,145,63.0,2,2246608.0,Sí,Sí
+27,Otro,Casado,2.95,62,76.0,4,274719.0,Sí,Sí
+35,Femenino,Soltero,2.42,115,,4,2227459.0,Sí,Sí
+26,Femenino,Soltero,,112,80.0,1,2174265.0,No,No
+38,Femenino,Unión libre,3.95,46,56.0,5,1592113.0,Sí,Sí
+22,Masculino,Unión libre,3.63,56,63.0,2,340739.0,No,No
+16,Masculino,Soltero,3.03,117,60.0,3,1829753.0,No,Sí
+16,Masculino,Unión libre,3.03,44,90.0,3,1970100.0,No,Sí
+35,Femenino,Unión libre,3.04,144,98.0,4,1706216.0,No,No
+28,Femenino,Unión libre,4.24,3,78.0,3,531060.0,No,Sí
+24,Otro,Casado,3.39,147,94.0,5,3275787.0,No,No
+18,Otro,Casado,3.42,46,80.0,4,1488910.0,Sí,No
+22,Femenino,Unión libre,3.72,142,78.0,4,1822236.0,Sí,Sí
+21,Femenino,Unión libre,3.32,46,52.0,4,72420.0,No,Sí
+23,Otro,Casado,3.07,77,50.0,4,3275884.0,Sí,No
+24,Femenino,Casado,3.1,123,85.0,1,1626760.0,Sí,Sí
+20,Masculino,Soltero,3.16,74,58.0,3,2078770.0,No,Sí
+16,Femenino,Soltero,3.18,102,50.0,5,2896589.0,Sí,Sí
+34,Masculino,Casado,3.56,136,52.0,2,1458956.0,No,Sí
+25,Otro,Unión libre,3.23,89,85.0,4,2770595.0,Sí,No
+27,Femenino,Unión libre,3.57,143,84.0,6,350939.0,No,No
+39,Masculino,Unión libre,3.16,68,40.0,1,2440789.0,No,No
+30,Femenino,Unión libre,3.24,60,79.0,4,3257793.0,No,Sí
+37,Femenino,Soltero,2.2,137,83.0,3,1535666.0,No,Sí
+39,Masculino,Casado,3.66,49,58.0,3,2895105.0,No,No
+24,Masculino,Unión libre,3.37,2,51.0,1,3467138.0,Sí,No
+35,Femenino,Soltero,3.7,106,47.0,1,1796126.0,No,No
+32,Femenino,Unión libre,5.5,112,47.0,4,1729977.0,No,No
+32,Femenino,Casado,4.24,93,92.0,5,1281365.0,No,No
+35,Femenino,Soltero,3.13,117,84.0,4,50000.0,No,No
+27,Femenino,Casado,3.75,80,51.0,3,1347712.0,Sí,Sí
+22,Femenino,Casado,2.68,108,87.0,1,1280711.0,No,No
+17,Femenino,Soltero,3.51,50,72.0,4,2959068.0,No,No
+18,Femenino,Soltero,2.67,146,84.0,2,1368059.0,Sí,Sí
+32,Masculino,Soltero,2.89,34,65.0,5,2206817.0,No,Sí
+20,Masculino,Soltero,4.16,45,78.0,5,2030586.0,Sí,No
+32,Masculino,Soltero,3.1,153,67.0,4,,Sí,No
+39,Femenino,Soltero,3.31,68,97.0,5,1597475.0,Sí,No
+32,Femenino,Soltero,3.64,92,44.0,1,2304918.0,Sí,Sí
+32,Femenino,Unión libre,3.45,63,47.0,4,2632855.0,No,Sí
+17,Masculino,Casado,3.28,48,64.0,3,3191799.0,Sí,No
+17,Masculino,Soltero,3.38,148,,5,1585797.0,No,Sí
+37,Masculino,Unión libre,4.4,73,85.0,2,1505686.0,No,No
+38,Masculino,Unión libre,3.17,4,62.0,4,1150575.0,Sí,Sí
+20,Femenino,Unión libre,3.3,99,69.0,5,,No,No
+16,Masculino,Casado,3.73,69,84.0,1,3107577.0,No,No
+16,Masculino,Soltero,3.75,89,86.0,3,1966238.0,No,No
+34,Otro,Unión libre,3.79,3,62.0,4,3545151.0,Sí,No
+17,Masculino,Casado,3.52,125,,3,1918509.0,No,No
+36,Femenino,Casado,2.63,38,86.0,2,2579528.0,No,No
+27,Femenino,Casado,4.02,128,59.0,2,2008137.0,Sí,Sí
+21,Masculino,Unión libre,2.63,23,,2,2318244.0,Sí,No
+38,Femenino,Soltero,3.35,56,57.0,5,2233409.0,No,Sí
+19,Femenino,Unión libre,2.82,99,41.0,3,1660011.0,Sí,No
+38,Otro,Unión libre,3.17,69,43.0,1,2873998.0,No,No
+26,Masculino,Soltero,3.36,40,,3,2572761.0,No,Sí
+39,Otro,Soltero,3.36,59,72.0,3,2822155.0,No,No
+32,Femenino,Soltero,3.41,107,75.0,2,2256181.0,No,Sí
+21,Masculino,Casado,4.01,56,,3,1274744.0,Sí,Sí
+39,Femenino,Soltero,3.43,30,76.0,3,3367508.0,Sí,No
+20,Otro,Unión libre,3.08,83,58.0,3,1789955.0,No,No
+35,Femenino,Soltero,3.68,151,86.0,4,2291253.0,No,No
+17,Masculino,Unión libre,3.79,35,67.0,2,2508305.0,No,Sí
+21,Femenino,Casado,2.59,157,79.0,4,2285937.0,Sí,Sí
+37,Masculino,Unión libre,3.5,151,59.0,3,2732333.0,Sí,Sí
+26,Masculino,Unión libre,3.55,107,88.0,3,2858702.0,Sí,Sí
+31,Masculino,Soltero,3.05,105,72.0,4,1820133.0,No,No
+31,Masculino,Soltero,3.89,157,51.0,3,3300373.0,Sí,No
+16,Masculino,Unión libre,3.12,85,97.0,5,1786477.0,No,No
+24,Masculino,Soltero,3.26,134,90.0,4,2269399.0,No,No
+21,Femenino,Casado,3.11,13,54.0,3,1689857.0,No,Sí
+31,Masculino,Casado,3.21,119,80.0,5,1461221.0,No,No
+18,Masculino,Soltero,2.65,137,78.0,4,,Sí,Sí
+35,Femenino,Casado,2.48,79,41.0,2,4497517.0,No,Sí
+19,Femenino,Soltero,4.0,143,68.0,2,1710592.0,No,No
+34,Femenino,Unión libre,2.78,105,80.0,2,2972257.0,No,Sí
+18,Masculino,Unión libre,2.7,69,49.0,5,1739270.0,No,Sí
+34,Masculino,Casado,2.12,43,41.0,4,1991612.0,No,No
+35,Masculino,Soltero,2.88,72,90.0,5,3406067.0,Sí,No
+22,Masculino,Soltero,2.54,44,50.0,4,1141171.0,Sí,No
+35,Masculino,Casado,4.02,106,52.0,3,929472.0,No,Sí
+24,Masculino,Unión libre,3.7,83,49.0,1,15000000.0,No,Sí
+16,Masculino,Casado,2.86,81,53.0,4,2530924.0,Sí,No
+23,Masculino,Unión libre,4.33,106,57.0,3,2370933.0,No,Sí
+22,Femenino,Soltero,3.69,20,90.0,6,2288543.0,No,No
+33,Masculino,Unión libre,,6,93.0,2,2027305.0,Sí,Sí
+23,Masculino,Casado,1.95,69,,3,2629232.0,No,No
+16,Femenino,Soltero,4.35,126,96.0,4,-330937.0,No,Sí
+26,Femenino,Casado,2.51,142,78.0,4,,Sí,No
+33,Masculino,Casado,2.38,159,,3,1925110.0,No,No
+38,Femenino,Unión libre,3.71,147,42.0,4,2563627.0,No,No
+25,Femenino,Casado,4.42,142,59.0,2,3191812.0,No,Sí
+18,Masculino,Unión libre,3.89,148,45.0,4,1291920.0,No,No
+22,Femenino,Soltero,3.48,153,66.0,4,3165662.0,No,No
+31,Otro,Unión libre,3.5,119,92.0,5,,No,No
+31,Masculino,Soltero,3.63,127,41.0,5,1896072.0,No,No
+35,Masculino,Unión libre,3.58,141,68.0,3,2465146.0,No,Sí
+32,Femenino,Casado,3.34,56,77.0,2,1837411.0,Sí,Sí
+17,Femenino,Unión libre,3.25,57,42.0,6,2888094.0,Sí,No
+16,Masculino,Unión libre,6.0,20,55.0,3,1676316.0,Sí,Sí
+31,Masculino,Soltero,2.82,81,69.0,5,1688372.0,No,No
+27,Masculino,Casado,3.06,68,79.0,2,2841583.0,Sí,No
+20,Femenino,Unión libre,2.35,130,41.0,4,1389500.0,No,No
+20,Femenino,Casado,3.15,86,56.0,5,2199143.0,Sí,No
+38,Masculino,Unión libre,2.71,48,80.0,5,671613.0,Sí,No
+24,Femenino,Unión libre,2.65,146,51.0,3,3455711.0,No,Sí
+24,Femenino,Casado,3.29,114,74.0,4,2965241.0,No,Sí
+18,Masculino,Unión libre,3.9,88,82.0,3,4200085.0,Sí,No
+34,Masculino,Casado,3.66,84,40.0,1,3070690.0,No,Sí
+31,Femenino,Unión libre,2.41,127,94.0,4,1096279.0,No,Sí
+31,Femenino,Soltero,,139,84.0,4,2534919.0,Sí,No
+18,Femenino,Casado,3.67,116,54.0,5,1265592.0,No,No
+35,Femenino,Unión libre,2.71,126,65.0,3,3262430.0,No,No
+39,Masculino,Unión libre,3.09,70,76.0,2,1119087.0,Sí,Sí
+37,Masculino,Soltero,3.48,85,60.0,1,1080676.0,No,Sí
+39,Femenino,Casado,2.72,32,88.0,3,712150.0,No,Sí
+16,Masculino,Unión libre,3.25,80,70.0,3,1609296.0,No,No
+39,Masculino,Soltero,2.53,151,64.0,4,1448417.0,Sí,No
+35,Masculino,Unión libre,2.9,60,62.0,3,990680.0,Sí,No
+26,Masculino,Casado,3.36,60,63.0,5,3591847.0,No,No
+32,Masculino,Unión libre,2.4,97,96.0,6,2423904.0,Sí,No
+23,Masculino,Unión libre,3.42,27,77.0,4,2329787.0,No,No
+19,Masculino,Unión libre,3.19,42,67.0,5,,No,Sí
+21,Masculino,Unión libre,3.48,85,60.0,4,2205006.0,No,No
+23,Femenino,Soltero,3.31,16,93.0,3,1401055.0,No,No
+35,Femenino,Soltero,3.88,97,82.0,2,639832.0,No,No
+18,Femenino,Casado,,97,57.0,3,1355954.0,Sí,No
+31,Femenino,Soltero,2.99,64,75.0,3,3204332.0,No,No
+18,Femenino,Soltero,3.26,73,,5,995731.0,Sí,No
+33,Masculino,Casado,3.47,84,84.0,3,2282501.0,Sí,No
+29,Femenino,Soltero,3.22,4,94.0,5,2827140.0,No,No
+33,Femenino,Soltero,3.22,1,48.0,4,2228275.0,No,Sí
+17,Femenino,Casado,2.85,21,92.0,2,2319186.0,No,Sí
+37,Masculino,Casado,2.87,111,77.0,6,2524483.0,Sí,No
+18,Masculino,Casado,2.5,56,97.0,3,2303424.0,No,No
+31,Masculino,Unión libre,4.07,65,69.0,3,3287259.0,Sí,Sí
+24,Masculino,Unión libre,2.58,73,99.0,4,1167766.0,No,No
+19,Femenino,Casado,2.85,97,83.0,2,2192339.0,Sí,Sí
+16,Femenino,Casado,2.84,143,73.0,4,,No,Sí
+19,Masculino,Casado,3.65,111,71.0,3,341003.0,No,No
+16,Otro,Unión libre,3.05,124,42.0,3,1934663.0,No,Sí
+29,Femenino,Unión libre,3.82,85,42.0,6,2434703.0,No,Sí
+36,Masculino,Soltero,2.86,75,67.0,3,3304534.0,No,Sí
+31,Masculino,Soltero,3.34,87,83.0,2,3935833.0,No,No
+35,Masculino,Casado,2.78,37,54.0,3,,Sí,No
+39,Masculino,Unión libre,4.27,58,80.0,5,2581732.0,Sí,No
+23,Masculino,Unión libre,2.61,137,62.0,2,2127971.0,No,No
+22,Masculino,Unión libre,3.35,98,79.0,2,80000000.0,No,Sí
+18,Masculino,Casado,3.52,62,50.0,1,1883170.0,No,No
+32,Masculino,Soltero,3.41,48,87.0,1,3032301.0,Sí,Sí
+16,Femenino,Casado,3.11,31,71.0,5,2718625.0,No,No
+31,Masculino,Soltero,3.14,134,97.0,4,970932.0,No,No
+27,Femenino,Soltero,3.22,20,98.0,3,2491220.0,No,No
+34,Masculino,Casado,3.13,19,96.0,4,2422714.0,No,Sí
+37,Otro,Soltero,3.68,153,93.0,3,2279912.0,No,No
+38,Masculino,Soltero,4.31,126,75.0,6,1977715.0,Sí,Sí
+37,Masculino,Unión libre,2.92,67,99.0,6,2532467.0,No,Sí
+29,Otro,Soltero,2.52,109,72.0,3,2557850.0,No,No
+21,Femenino,Casado,3.16,115,63.0,5,1486832.0,No,Sí
+21,Femenino,Casado,4.49,142,78.0,4,2364011.0,Sí,No
+28,Masculino,Soltero,2.8,119,73.0,3,1848483.0,Sí,Sí
+34,Masculino,Unión libre,4.02,78,95.0,2,810212.0,No,Sí
+37,Femenino,Unión libre,4.04,115,67.0,3,1550714.0,No,No
+23,Otro,Soltero,2.92,91,76.0,4,749048.0,No,No
+17,Femenino,Soltero,3.48,13,,6,2784074.0,No,No
+36,Femenino,Casado,4.01,154,43.0,4,2284711.0,No,No
+16,Masculino,Soltero,3.01,124,,5,1715607.0,Sí,No
+30,Femenino,Unión libre,3.1,57,95.0,4,3136417.0,No,Sí
+16,Masculino,Soltero,2.91,27,40.0,5,2054392.0,No,No
+20,Masculino,Casado,2.69,25,40.0,4,855021.0,No,No
+31,Masculino,Casado,2.88,112,86.0,3,1648417.0,No,No
+34,Femenino,Casado,2.59,65,59.0,3,3306283.0,No,No
+19,Masculino,Casado,3.22,152,58.0,5,1464419.0,No,No
+18,Masculino,Casado,2.82,130,68.0,1,2220177.0,No,No
+32,Femenino,Soltero,3.32,43,49.0,5,2595101.0,Sí,No
+32,Masculino,Soltero,2.42,96,99.0,2,2471958.0,Sí,Sí
+27,Femenino,Soltero,3.37,41,57.0,3,3959567.0,No,Sí
+29,Masculino,Soltero,3.62,5,67.0,5,1058957.0,Sí,No
+36,Femenino,Casado,2.2,22,74.0,2,1138829.0,Sí,Sí
+21,Femenino,Unión libre,3.39,88,82.0,2,1072196.0,No,No
+18,Masculino,Soltero,3.81,122,86.0,3,1763265.0,No,No
+24,Masculino,Unión libre,2.6,146,70.0,5,2879501.0,No,No
+20,Masculino,Soltero,4.04,50,66.0,1,1174612.0,Sí,Sí
+39,Masculino,Soltero,3.41,10,50.0,5,2890688.0,Sí,Sí
+32,Otro,Unión libre,2.85,11,88.0,2,2028101.0,Sí,No
+29,Masculino,Casado,3.17,73,88.0,6,1112802.0,Sí,No
+36,Femenino,Soltero,3.48,7,77.0,6,598904.0,No,No
+18,Masculino,Soltero,3.24,151,44.0,3,777943.0,Sí,No
+16,Femenino,Soltero,3.47,40,47.0,3,1467317.0,No,No
+35,Femenino,Unión libre,2.74,84,73.0,3,1864679.0,Sí,No
+36,Femenino,Casado,-1.0,71,87.0,4,3076850.0,No,No
+38,Femenino,Unión libre,2.49,54,91.0,1,2639270.0,No,Sí
+16,Masculino,Unión libre,3.14,136,95.0,1,1328846.0,No,No
+18,Masculino,Casado,2.75,46,51.0,1,2326932.0,No,No
+33,Otro,Unión libre,2.83,142,77.0,3,3321237.0,No,No
+25,Femenino,Casado,3.82,103,40.0,2,3499133.0,Sí,Sí
+37,Otro,Soltero,,41,70.0,4,1748475.0,No,No
+18,Masculino,Casado,3.5,59,43.0,6,2766630.0,No,No
+23,Femenino,Soltero,2.65,11,88.0,3,3111964.0,No,No
+29,Otro,Unión libre,,129,84.0,3,794342.0,Sí,Sí
+39,Masculino,Unión libre,3.81,6,89.0,3,1590074.0,Sí,No
+33,Masculino,Soltero,3.27,79,44.0,5,3776014.0,No,No
+30,Femenino,Unión libre,4.36,130,69.0,5,1759171.0,No,Sí
+37,Femenino,Casado,3.4,108,95.0,5,,No,No
+38,Femenino,Soltero,3.3,2,63.0,6,1903230.0,Sí,No
+17,Masculino,Unión libre,3.05,26,98.0,1,,No,No
+25,Femenino,Soltero,3.27,113,42.0,5,2005208.0,Sí,No
+17,Masculino,Casado,3.12,106,50.0,4,2572291.0,Sí,Sí
+32,Masculino,Casado,3.55,39,84.0,2,2750577.0,No,Sí
+23,Masculino,Unión libre,3.68,128,,6,1716050.0,Sí,No
+16,Femenino,Casado,2.81,7,65.0,2,1584485.0,Sí,Sí
+24,Femenino,Soltero,2.53,100,66.0,4,2122752.0,No,Sí
+26,Femenino,Casado,2.28,159,85.0,2,2142223.0,Sí,Sí
+37,Masculino,Soltero,3.45,123,93.0,3,2043261.0,Sí,Sí
+31,Femenino,Soltero,2.65,106,82.0,4,2076125.0,Sí,No
+22,Masculino,Casado,2.12,100,66.0,3,1401163.0,Sí,Sí
+25,Femenino,Unión libre,3.39,3,81.0,3,2600229.0,Sí,No
+38,Masculino,Casado,4.45,109,90.0,3,2479385.0,No,Sí
+18,Masculino,Soltero,3.2,18,89.0,5,931193.0,Sí,No
+33,Femenino,Soltero,3.62,31,45.0,2,1688670.0,Sí,Sí
+39,Masculino,Casado,3.24,136,98.0,3,2074463.0,No,No
+28,Femenino,Unión libre,3.15,11,54.0,5,1572549.0,No,No
+22,Femenino,Unión libre,3.66,138,92.0,5,2509897.0,No,Sí
+19,Masculino,Soltero,3.05,45,69.0,3,1946493.0,No,No
+28,Femenino,Soltero,3.33,118,81.0,4,2135258.0,No,Sí
+35,Masculino,Unión libre,3.36,15,76.0,5,,No,No
+16,Femenino,Casado,2.87,128,97.0,5,405424.0,No,Sí
+23,Otro,Soltero,3.7,62,76.0,3,359721.0,No,No
+29,Femenino,Soltero,3.11,108,81.0,2,2471687.0,Sí,Sí
+31,Masculino,Unión libre,2.82,118,99.0,2,2213529.0,Sí,No
+29,Otro,Casado,3.47,20,76.0,2,2350929.0,Sí,Sí
+27,Femenino,Unión libre,2.75,157,74.0,3,2107578.0,No,Sí
+34,Masculino,Casado,3.21,12,62.0,1,2171653.0,No,No
+38,Masculino,Casado,3.2,3,45.0,4,2775218.0,No,No
+30,Femenino,Casado,3.74,155,43.0,3,2355695.0,No,Sí
+17,Femenino,Soltero,3.44,101,,2,2832727.0,No,Sí
+17,Femenino,Unión libre,3.19,58,99.0,5,,Sí,Sí
+38,Femenino,Unión libre,3.61,127,48.0,3,1759694.0,Sí,Sí
+37,Femenino,Casado,3.9,26,88.0,1,2155362.0,No,Sí
+34,Masculino,Soltero,3.48,68,68.0,5,1331057.0,No,No
+37,Masculino,Soltero,3.21,24,52.0,1,1696122.0,No,Sí
+37,Masculino,Unión libre,2.54,130,98.0,4,2142057.0,No,Sí
+32,Femenino,Soltero,2.67,96,86.0,4,2131454.0,Sí,No
+35,Masculino,Soltero,3.05,24,91.0,3,1914864.0,No,No
+25,Femenino,Casado,2.9,147,56.0,5,889452.0,No,Sí
+21,Femenino,Soltero,3.11,153,84.0,3,2509127.0,No,Sí
+30,Femenino,Casado,3.23,125,71.0,3,2667382.0,No,No
+37,Masculino,Unión libre,3.46,132,87.0,1,3314952.0,Sí,Sí
+26,Femenino,Soltero,3.16,8,61.0,2,2353420.0,Sí,No
+20,Masculino,Unión libre,3.44,115,43.0,5,2001169.0,No,Sí
+16,Femenino,Unión libre,3.23,133,44.0,3,1189576.0,No,No
+23,Masculino,Soltero,2.21,59,76.0,3,3193614.0,No,Sí
+36,Masculino,Soltero,2.73,120,80.0,3,2198266.0,Sí,No
+27,Femenino,Unión libre,3.13,138,88.0,3,,No,No
+27,Masculino,Soltero,2.6,107,52.0,1,1796755.0,Sí,No
+20,Masculino,Casado,3.5,107,73.0,3,1745624.0,Sí,Sí
+22,Femenino,Casado,3.97,130,84.0,4,2550613.0,No,Sí
+19,Femenino,Soltero,3.81,75,61.0,2,1182847.0,No,Sí
+21,Femenino,Unión libre,3.09,29,92.0,2,3300345.0,Sí,Sí
+28,Femenino,Soltero,3.95,20,98.0,1,3126021.0,Sí,Sí
+35,Femenino,Soltero,3.27,155,62.0,3,1716750.0,No,No
+30,Masculino,Unión libre,3.03,33,90.0,5,1308908.0,Sí,No
+18,Masculino,Unión libre,2.89,40,42.0,1,387835.0,No,No
+38,Masculino,Casado,3.05,50,81.0,2,998868.0,No,No
+23,Otro,Unión libre,3.01,81,,3,2583929.0,Sí,No
+35,Femenino,Casado,3.29,57,71.0,4,2252273.0,Sí,Sí
+31,Masculino,Unión libre,3.28,74,84.0,4,2394922.0,No,No
+28,Femenino,Soltero,3.2,22,90.0,3,,No,Sí
+33,Otro,Casado,3.42,127,97.0,4,1683347.0,No,No
+25,Masculino,Casado,3.8,149,88.0,4,3093818.0,No,No
+34,Femenino,Casado,3.67,16,60.0,5,1923178.0,No,No
+32,Femenino,Soltero,2.46,68,85.0,5,982164.0,No,No
+39,Femenino,Soltero,1.92,107,83.0,2,1910718.0,No,Sí
+34,Masculino,Soltero,3.67,138,60.0,2,1383186.0,No,No
+38,Femenino,Soltero,2.52,93,83.0,2,2266943.0,No,No
+20,Otro,Soltero,3.09,14,50.0,3,2016436.0,No,No
+36,Femenino,Casado,2.61,90,78.0,6,2434637.0,No,No
+38,Femenino,Soltero,2.3,32,43.0,3,1025661.0,No,Sí
+24,Otro,Casado,3.47,124,90.0,2,1641026.0,Sí,Sí
+27,Femenino,Soltero,3.58,15,40.0,4,2872347.0,No,Sí
+36,Masculino,Unión libre,2.91,65,67.0,3,,Sí,Sí
+16,Femenino,Casado,1.9,155,63.0,2,1197510.0,Sí,No
+16,Femenino,Unión libre,2.93,46,74.0,3,2159437.0,Sí,No
+30,Masculino,Casado,3.4,147,52.0,3,2229383.0,No,No
+17,Femenino,Unión libre,2.46,123,,4,1608920.0,No,No
+37,Otro,Soltero,3.29,0,73.0,1,,Sí,No
+31,Otro,Soltero,,86,50.0,2,2426580.0,No,No
+23,Femenino,Soltero,3.49,127,,3,2679708.0,No,Sí
+28,Masculino,Casado,3.26,66,90.0,2,1144622.0,Sí,No
+36,Otro,Unión libre,2.71,3,56.0,4,1000.0,No,Sí
+16,Femenino,Soltero,3.8,152,74.0,3,3209612.0,No,Sí
+31,Masculino,Unión libre,3.12,46,99.0,3,1907286.0,No,No
+22,Otro,Unión libre,,37,57.0,5,,No,Sí
+20,Femenino,Soltero,2.73,142,79.0,4,1099126.0,No,Sí
+37,Femenino,Soltero,2.98,20,61.0,2,1871410.0,Sí,Sí
+38,Femenino,Unión libre,2.76,56,96.0,3,2828677.0,Sí,Sí
+18,Masculino,Soltero,3.11,116,63.0,4,1967395.0,Sí,No
+27,Masculino,Soltero,4.06,45,97.0,4,2151385.0,No,Sí
+31,Masculino,Soltero,2.51,141,58.0,2,1202926.0,Sí,Sí
+34,Femenino,Casado,2.39,144,76.0,6,2786494.0,Sí,No
+20,Masculino,Unión libre,3.94,38,78.0,3,1083473.0,No,No
+37,Masculino,Unión libre,3.1,136,60.0,2,1596402.0,No,No
+29,Masculino,Casado,2.87,98,47.0,2,2503931.0,No,Sí
+20,Femenino,Unión libre,3.72,76,67.0,1,368454.0,Sí,No
+30,Otro,Soltero,2.9,114,44.0,5,2139168.0,Sí,No
+32,Masculino,Unión libre,4.11,133,56.0,2,1168741.0,No,No
+29,Masculino,Soltero,3.54,150,76.0,2,2013239.0,Sí,No
+35,Femenino,Casado,2.96,90,75.0,5,,Sí,No
+20,Femenino,Soltero,4.28,97,93.0,3,3684667.0,No,Sí
+27,Masculino,Unión libre,2.9,119,58.0,1,1685503.0,No,No
+31,Femenino,Unión libre,3.57,45,66.0,1,3474121.0,No,No
+31,Masculino,Unión libre,3.35,37,92.0,2,2469561.0,No,No
+36,Masculino,Casado,3.85,141,73.0,2,1358832.0,No,Sí
+22,Femenino,Casado,3.98,99,50.0,4,2264648.0,Sí,Sí
+19,Masculino,Unión libre,3.22,71,93.0,2,1756472.0,No,Sí
+16,Otro,Soltero,2.82,34,84.0,2,2193725.0,Sí,Sí
+20,Masculino,Casado,3.43,146,,4,1428887.0,Sí,Sí
+38,Femenino,Unión libre,2.86,29,51.0,4,3352142.0,No,No
+25,Femenino,Unión libre,4.21,77,93.0,3,2740318.0,Sí,No
+37,Masculino,Casado,3.27,83,60.0,3,2025425.0,No,No
+20,Femenino,Casado,3.02,112,93.0,3,,Sí,No
+19,Masculino,Casado,3.29,24,50.0,3,2059423.0,No,No
+17,Otro,Soltero,2.53,87,78.0,3,2878099.0,No,Sí
+35,Masculino,Soltero,2.71,13,,3,2030640.0,Sí,Sí
+25,Masculino,Unión libre,3.8,153,44.0,5,2315110.0,Sí,Sí
+34,Masculino,Casado,2.87,101,56.0,1,1934848.0,No,No
+16,Otro,Soltero,2.68,149,95.0,4,2076241.0,No,No
+39,Femenino,Casado,3.47,82,59.0,2,2136425.0,No,Sí
+20,Femenino,Unión libre,3.79,109,80.0,4,1464214.0,No,No
+28,Masculino,Soltero,3.56,130,85.0,4,1679145.0,No,No
+19,Femenino,Soltero,3.7,18,97.0,5,1826595.0,No,No
+31,Masculino,Soltero,2.82,27,51.0,1,2183768.0,No,No
+39,Femenino,Unión libre,2.49,70,45.0,3,1975536.0,No,No
+31,Masculino,Casado,3.95,62,56.0,3,2938426.0,No,Sí
